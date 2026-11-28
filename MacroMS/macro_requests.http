@@ -1,0 +1,8 @@
+POST http://localhost:3001/macro HTTP/1.1
+content-type: application/json
+
+{
+    "weight": 180,
+    "activity": 2,
+    "goal": 2
+}

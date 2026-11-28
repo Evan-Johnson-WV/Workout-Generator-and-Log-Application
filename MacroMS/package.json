@@ -1,0 +1,17 @@
+{
+  "name": "macroms",
+  "version": "1.0.0",
+  "description": "\"Macro Calculating MicroService\"",
+  "main": "controller.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon controller.mjs"
+  },
+  "author": "Evan Johnson",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-async-handler": "^1.2.0",
+    "nodemon": "^3.1.10"
+  }
+}
