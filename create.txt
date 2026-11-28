@@ -1,1 +1,0 @@
-['Barbell Deadlift', 'Romanian Deadlift With Dumbbells', 'Clean Deadlift', 'Sumo deadlift', 'Romanian Deadlift from Deficit', 'Power Snatch', 'Power Clean from Blocks', 'Natural Glute Ham Raise', 'Glute ham raise-', 'Snatch Deadlift']
